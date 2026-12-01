@@ -1,10 +1,10 @@
 # Project_school
-# School Project: [Project Title]
+# School Project
 
 A digital repository containing the files, documentation, and resources developed for my school project on **[Topic]**.
 
 ## Overview
-This project explores **[briefly state what your project covers or solves]** and was created as part of my school coursework.
+This project explores and was created as part of my school coursework.
 
 ## What's Inside
 - `index.html` / `[main-file]` — Main project file
